@@ -90,3 +90,8 @@ Root cause: The reason why a problem occurs
 Technical mindset: The ability to break things down into smaller steps or pieces and work with them in an orderly and logical way
 
 Visualization: (Refer to data visualization) 
+
+Python
+I just know Python usage in data analysis. Write Python to visualize data and extract insights from data. As a data analyst, Python can help with tasks such as data manipulation, statistical analysis, data visualization, and machine learning.
+
+
