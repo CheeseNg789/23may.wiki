@@ -95,3 +95,11 @@ Python
 I just know Python usage in data analysis. Write Python to visualize data and extract insights from data. As a data analyst, Python can help with tasks such as data manipulation, statistical analysis, data visualization, and machine learning.
 
 
+# **Life cycle**
+**Plan**: Decide what kind of data is needed, how it will be managed, and who will be responsible for it.
+**Capture**: Collect or bring in data from a variety of different sources.
+**Manage**: Care for and maintain the data. This includes determining how and where it is stored and the tools used to do so.
+**Analyze**: Use the data to solve problems, make decisions, and support business goals.
+**Archive**: Keep relevant data stored for long-term and future reference.
+**Destroy**: Remove data from storage and delete any shared copies of the data.
+
