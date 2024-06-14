@@ -187,5 +187,6 @@ These tools
 - **Tableau**'s simple drag-and-drop feature lets users create interactive graphs in dashboards and worksheets 
 - **Looker** communicates directly with a database, allowing you to connect your data right to the visual tool you choose 
 A career as a data analyst also involves using programming languages, like R and Python, which are used a lot for statistical analysis, visualization, and other data analysis.
+
 **Key takeaway**
 You have a lot of tools as a data analyst. This is a first glance at the possibilities, and you will explore many of these tools in-depth throughout this program. 
