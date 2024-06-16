@@ -192,10 +192,12 @@ A career as a data analyst also involves using programming languages, like R and
 You have a lot of tools as a data analyst. This is a first glance at the possibilities, and you will explore many of these tools in-depth throughout this program. 
 The choice of data analysis tools depends on the specific task at hand. Spreadsheets are suitable for organizing, cleaning, and analyzing small to medium datasets. Databases are ideal for storing, managing, and analyzing large and complex datasets. Data analysts often use a combination of spreadsheets, databases, and programming languages to effectively handle a wide range of data analysis tasks.
 
-## _A formula is a set of instructions, whereas a function is a preset command._
+_A formula is a set of instructions, whereas a function is a preset command._
 
-Glossary terms from module 2
+## Glossary terms from module 2
+
 Terms and definitions for Course 1, Module 2
+
 **Database**: A collection of data stored in a computer system
 
 **Formula**: A set of instructions used to perform a calculation using the data in a spreadsheet
@@ -214,4 +216,6 @@ Terms and definitions for Course 1, Module 2
 
 **SQL**: (Refer to Structured Query Language)
 
+[More spreadsheet resources](https://www.coursera.org/learn/foundations-data/supplement/tb0lx/more-spreadsheet-resources)
 
+[Microsoft training](https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb)
