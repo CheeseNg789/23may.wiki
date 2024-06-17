@@ -219,3 +219,35 @@ Terms and definitions for Course 1, Module 2
 [More spreadsheet resources](https://www.coursera.org/learn/foundations-data/supplement/tb0lx/more-spreadsheet-resources)
 
 [Microsoft training](https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb)
+
+Pivot table: Summarization
+Chart: Visualization
+
+# SQL (Store, Organize, Analyze)
+- Query is a request for data or information from database
+
+**Resources to learn more**
+Nonsubscribers may access these resources for free, but if a site limits the number of free articles per month and you already reached your limit, bookmark the resource and come back to it later.
+
+[W3Schools SQL Tutorial](https://www.w3schools.com/sql/default.asp)
+: If you would like to explore a detailed tutorial of SQL, this is the perfect place to start. This tutorial includes interactive examples you can edit, test, and recreate. Use it as a reference or complete the whole tutorial to practice using SQL. Click the green Start learning SQL now button or the Next button to begin the tutorial.
+
+[SQL Cheat Sheet](https://www.sqltutorial.org/sql-cheat-sheet/)
+: For more advanced learners, go through this handy 3-page resource to gain an overview of additional SQL functions and formulas. By the time you are finished looking through the cheat sheet, you will know a lot more about the various SQL techniques and will be prepared to use it for business analysis and other tasks.
+
+[Tableau Public](https://public.tableau.com/app/learn/how-to-videos)
+
+Check out their website to learn more about 
+[RStudio](https://rstudio.com/)
+.
+
+You could easily spend days exploring all the resources provided at RStudio.com, but the 
+[RStudio Cheatsheets](https://rstudio.com/resources/cheatsheets/)
+ and the 
+[RStudio Visualize Data Primer](https://rstudio.cloud/learn/primers/3)
+ are great places to start. When you have more time, check out the webinars and videos which offer advice and helpful perspectives for both beginners and advanced users.
+
+Attribute: A characteristic or quality of data used to label a column in a table
+
+Observation: The attributes that describe a piece of data contained in a row of a table
+
