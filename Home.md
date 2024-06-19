@@ -251,3 +251,6 @@ Attribute: A characteristic or quality of data used to label a column in a table
 
 Observation: The attributes that describe a piece of data contained in a row of a table
 
+`**Fairness: Ensuring that your analysis doesn't create or reinforce bias (Sự công bằng: Đảm bảo rằng quá trình phân tích không tạo ra hoặc ủng hộ định kiến)**`
+
+This can be challenging, but if the analysis is not objective, the conclusions can be misleading and even harmful. In this reading, you’re going to explore some best practices you can use to guide your work toward a more fair analysis! 
