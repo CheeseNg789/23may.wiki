@@ -254,3 +254,29 @@ Observation: The attributes that describe a piece of data contained in a row of 
 `**Fairness: Ensuring that your analysis doesn't create or reinforce bias (Sự công bằng: Đảm bảo rằng quá trình phân tích không tạo ra hoặc ủng hộ định kiến)**`
 
 This can be challenging, but if the analysis is not objective, the conclusions can be misleading and even harmful. In this reading, you’re going to explore some best practices you can use to guide your work toward a more fair analysis! 
+
+Oversampling is the process of increasing the sample size of nondominant groups in order to better represent them and address imbalance datasets.
+
+* Business analyst—analyzes data to help businesses improve processes, products, or services
+
+* Data analytics consultant—analyzes the systems and models for using data
+
+* Data engineer—prepares and integrates data from different sources for analytical use
+
+* Data scientist—uses expert skills in technology and social science to find trends through data analysis
+
+* Data specialist—organizes or converts data for use in databases or software systems
+
+* Operations analyst—analyzes data to assess the performance of business operations and workflows
+
+Data analysts, data scientists, and data specialists sound very similar but focus on different tasks. As you start to browse job listings online, you might notice that companies’ job descriptions seem to combine these roles or look for candidates who may have overlapping skills. The fact that companies often blur the lines between them means that you should take special care when reading the job descriptions and the skills required. 
+
+![image](https://github.com/CheeseNg789/23may/assets/134319900/94301ef6-02ac-43be-ba70-f1356da71051)
+
+Business task: The question or problem data analysis resolves for a business
+
+Fairness: A quality of data analysis that does not create or reinforce bias 
+
+Oversampling: The process of increasing the sample size of nondominant groups in a population. This can help you better represent them and address imbalanced datasets  
+
+Self-reporting: A data collection technique where participants provide information about themselves
