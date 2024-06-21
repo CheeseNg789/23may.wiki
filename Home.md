@@ -1,5 +1,8 @@
 # Welcome to data analysis
 
+![image](https://github.com/CheeseNg789/23may/assets/134319900/fb8cf804-5e79-4abc-b908-321d79068d80)
+
+
 ## Data data everywhere
 ### What relation between data analysis and machine learning?
 "Don't worry about the right answers, see how quickly you can unwrap the gift and find out if there's anything fun in there"
@@ -280,3 +283,17 @@ Fairness: A quality of data analysis that does not create or reinforce bias
 Oversampling: The process of increasing the sample size of nondominant groups in a population. This can help you better represent them and address imbalanced datasets  
 
 Self-reporting: A data collection technique where participants provide information about themselves
+
+# Ask Questions to Make Data-Driven Decisions
+
+**Learning Objectives**
+
+* Explain the characteristics of effective questions with reference to the SMART framework
+
+* Discuss the common types of problems addressed by a data analyst
+
+* Explain how each step of the problem-solving roadmap contributes to common analysis scenarios
+
+* Explain the data analysis process, making specific reference to the ask, prepare, process, analyze, share, and act phases
+
+* Describe the key ideas associated with structured thinking including the problem domain, scope of work, and context
