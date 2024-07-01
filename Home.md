@@ -414,4 +414,62 @@ These six steps can help you to break the data analysis process into smaller, ma
 
 4. Identifying your options
 
+**Solve problems with data**
 
+Data analysts typically work with six problem types
+
+![image](https://github.com/CheeseNg789/23may/assets/134319900/f6ccf1b8-feaf-4f2a-8b91-67aef976898e)
+
+**Making predictions**
+
+A company that wants to know the best advertising method to bring in new customers is an example of a problem requiring analysts to make predictions. Analysts with data on location, type of media, and number of new customers acquired as a result of past ads can't guarantee future results, but they can help predict the best placement of advertising to reach the target audience.
+
+**Categorizing things**
+
+An example of a problem requiring analysts to categorize things is a company's goal to improve customer satisfaction. Analysts might classify customer service calls based on certain keywords or scores. This could help identify top-performing customer service representatives or help correlate certain actions taken with higher customer satisfaction scores.
+
+**Spotting something unusual**
+
+A company that sells smart watches that help people monitor their health would be interested in designing their software to spot something unusual. Analysts who have analyzed aggregated health data can help product developers determine the right algorithms to spot and set off alarms when certain data doesn't trend normally.
+
+**Identifying themes**
+
+User experience (UX) designers might rely on analysts to analyze user interaction data. Similar to problems that require analysts to categorize things, usability improvement projects might require analysts to identify themes to help prioritize the right product features for improvement. Themes are most often used to help researchers explore certain aspects of data. In a user study, user beliefs, practices, and needs are examples of themes. 
+
+By now you might be wondering if there is a difference between categorizing things and identifying themes. The best way to think about it is: categorizing things involves assigning items to categories; identifying themes takes those categories a step further by grouping them into broader themes.
+
+**Discovering connections**
+
+A third-party logistics company working with another company to get shipments delivered to customers on time is a problem requiring analysts to discover connections. By analyzing the wait times at shipping hubs, analysts can determine the appropriate schedule changes to increase the number of on-time deliveries. 
+
+**Finding patterns**
+
+Minimizing downtime caused by machine failure is an example of a problem requiring analysts to find patterns in data. For example, by analyzing maintenance data, they might discover that most failures happen if regular maintenance is delayed by more than a 15-day window. 
+
+Craft effective question
+
+S: specific -  Is the question specific? Does it address the problem? Does it have context? Will it uncover a lot of the information you need?
+
+M: measurable - Will the question give you answers that you can measure?
+
+A: action-oriented - Will the answers provide information that helps you devise some type of plan?
+
+R: relavant - Is the question about the particular problem you are trying to solve?
+
+T: time-bound - Are the answers relevant to the specific time being studied?
+
+Things to avoid when asking questions
+
+**Leading questions:** questions that only have a particular response
+
+Example: This product is too expensive, isn’t it?
+
+**Closed-ended questions**: questions that ask for a one-word or brief response only
+
+Example: Were you satisfied with the customer trial?
+
+**Vague questions:** questions that aren’t specific or don’t provide context
+
+Example: Does the tool work for you?
+
+no context. Is it about comparing the new tool to the one it replaces? When it comes to data entry, is the new tool faster, slower, or about the same as the old tool? If faster, how much time is saved? If slower, how much time is lost?” These questions give context (data entry) and help frame responses that are measurable (time).
