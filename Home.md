@@ -473,3 +473,12 @@ Example: Were you satisfied with the customer trial?
 Example: Does the tool work for you?
 
 no context. Is it about comparing the new tool to the one it replaces? When it comes to data entry, is the new tool faster, slower, or about the same as the old tool? If faster, how much time is saved? If slower, how much time is lost?” These questions give context (data entry) and help frame responses that are measurable (time).
+
+## Module 2: Data and Decisions
+
+Data-inspired vs data-driven
+
+Must learn: **Qualitative and quantitative data**. It's very important to take data from various channels
+
+![image](https://github.com/CheeseNg789/23may/assets/134319900/ed3cb806-5904-464b-9d3a-983bd96512ab)
+
