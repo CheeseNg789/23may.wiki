@@ -482,3 +482,44 @@ Must learn: **Qualitative and quantitative data**. It's very important to take d
 
 ![image](https://github.com/CheeseNg789/23may/assets/134319900/ed3cb806-5904-464b-9d3a-983bd96512ab)
 
+**Design compelling dashboard**
+
+[Requirements gathering worksheet](https://s3.amazonaws.com/looker-elearning-resources/Requirements+Gathering+Worksheet.pdf) 
+
+[Tableau's viz of the day (dashboard references uploaded by users)](https://public.tableau.com/app/discover)
+
+**Types of dashboards**
+
+Businesses will tailor a dashboard for a specific purpose. The three most common categories are:
+
+- **Strategic**: focuses on long term goals and strategies at the highest level of metrics
+
+- **Operational**: short-term performance tracking and intermediate goals
+
+- **Analytical**: consists of the datasets and the mathematics used in these sets
+
+**Strategic dashboards**: A wide range of businesses use strategic dashboards when evaluating and aligning their strategic goals. These dashboards provide information over the longest time frame—from a single financial quarter to years. 
+
+![image](https://github.com/CheeseNg789/23may/assets/134319900/523cf7ec-53b8-47d9-8c3c-5f5f808e73fb)
+
+**Operational dashboards**: Operational dashboards are, arguably, the most common type of dashboard. Because these dashboards contain information on a time scale of days, weeks, or months, they can provide performance insight almost in real-time. 
+
+![image](https://github.com/CheeseNg789/23may/assets/134319900/12ad9364-47ae-4975-b53c-0eb72c4de408)
+
+**Analytical dashboards**: Analytic dashboards contain a vast amount of data used by data analysts. These dashboards contain the details involved in the usage, analysis, and predictions made by data scientists. 
+
+![image](https://github.com/CheeseNg789/23may/assets/134319900/c6520048-ecfc-47c8-a4ef-432760d7d141)
+
+**The three (or four) V words for big data**
+
+- **Volume** describes the amount of data. 
+
+- **Variety** describes the different kinds of data. 
+
+- **Velocity** describes how fast the data can be processed. Some data analysts also consider a fourth V: veracity. 
+
+- **Veracity** refers to the quality and reliability of the data. These are all important considerations related to processing huge, complex datasets. 
+
+### Spreadsheet and the data life cycle
+
+
