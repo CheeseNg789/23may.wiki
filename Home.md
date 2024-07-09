@@ -522,4 +522,15 @@ Businesses will tailor a dashboard for a specific purpose. The three most common
 
 ### Spreadsheet and the data life cycle
 
+[Fomular Parse Error](https://www.benlcollins.com/spreadsheets/formula-parse-error/)
+
+### Scope of work and structure thinking
+
+**A statement of work** is a document that clearly identifies the products and services a vendor or contractor will provide to an organization. It includes objectives, guidelines, deliverables, schedule, and costs. 
+
+**A scope of work** is project-based and sets the expectations and boundaries of a project. A scope of work may be included in a statement of work to help define project outcomes. 
+
+As a junior data analyst, it's more typical to be asked to create a scope of work than a statement of work. 
+
+[Scope of work template (include deliverables)](https://docs.google.com/document/d/1zqfGwpjZyPAyERNPXNfIUM78YuBxYYj0atIE6_YopLA/template/preview?resourcekey=0-o9cjeaxYBBm7ZyYe4bpImw)
 
