@@ -564,6 +564,14 @@ It's very important to ensure all team members feel understood, valued, and appr
 
 * **Engage in the data community**: explore how to manage your online presence for job seekers of all kinds
 
+### Collect data
 
+![image](https://github.com/CheeseNg789/23may/assets/134319900/855ce69d-6f72-40cf-b2c8-c17daeb72034)
+
+Cookies: Small files stored on computers that contain information about users
+
+**Data sources**: If you don’t collect the data using your own resources, you might get data from **second-party or third-party** data providers. **Second-party data** is collected directly by another group and then sold. **Third-party data** is sold by a provider that didn’t collect the data themselves. Third-party data might come from a number of different sources.
+
+Discrete data isn't limited to dollar amounts. Examples of other discrete data are stars and points. When partial measurements (half-stars or quarter-points) aren't allowed, the data is discrete. If you don't accept anything other than full stars or points, the data is considered discrete. Dữ liệu rời rạc không bị giới hạn số tiền đô. Ví dụ của dữ liệu rời rạc là ngôi sao và điểm. Khi một phần đo lường (nửa sao hoặc 1/4 điểm) sẽ không được cho phép, đó là dữ liệu rời rạc. Nếu bạn không chấp nhận bất cứ gì khác ngoài sao và điểm trọn vẹn, dữ liệu sẽ được coi ;à rời rạc. 
 
 
