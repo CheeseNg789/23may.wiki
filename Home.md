@@ -534,3 +534,36 @@ As a junior data analyst, it's more typical to be asked to create a scope of wor
 
 [Scope of work template (include deliverables)](https://docs.google.com/document/d/1zqfGwpjZyPAyERNPXNfIUM78YuBxYYj0atIE6_YopLA/template/preview?resourcekey=0-o9cjeaxYBBm7ZyYe4bpImw)
 
+Context can turn raw data into meaningful information. It is very important for data analysts to **contextualize** their data. This means giving the data perspective by defining it. To do this, you need to identify:
+
+Who: The person or organization that created, collected, and/or funded the data collection
+
+What: The things in the world that data could have an impact on
+
+Where: The origin of the data
+
+When: The time when the data was created or collected
+
+Why: The motivation behind the creation or collection
+
+How: The method used to create or collect it
+
+**Clear communication is a key**
+
+It's very important to ensure all team members feel understood, valued, and appreciated. Building the skills to help make these things possible takes time and effort, but it can make my projects more successful and rewarding for everyone involved.
+
+# Prepare Data for Exploration
+
+* **Data types and structures**: learn about structured and unstructured data, data types, and data formats as you start thinking about how to prepare your data for analysis.
+
+* **Data responsibility**: identify bias in data and to ensure your data is credible.
+
+* **Database essentials**: access them and extract, filter, and sort the data they contain
+
+* **Organize and protect data**: learn best practices for organizing data and keeping it secure
+
+* **Engage in the data community**: explore how to manage your online presence for job seekers of all kinds
+
+
+
+
