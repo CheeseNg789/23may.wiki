@@ -574,4 +574,15 @@ Cookies: Small files stored on computers that contain information about users
 
 Discrete data isn't limited to dollar amounts. Examples of other discrete data are stars and points. When partial measurements (half-stars or quarter-points) aren't allowed, the data is discrete. If you don't accept anything other than full stars or points, the data is considered discrete. Dữ liệu rời rạc không bị giới hạn số tiền đô. Ví dụ của dữ liệu rời rạc là ngôi sao và điểm. Khi một phần đo lường (nửa sao hoặc 1/4 điểm) sẽ không được cho phép, đó là dữ liệu rời rạc. Nếu bạn không chấp nhận bất cứ gì khác ngoài sao và điểm trọn vẹn, dữ liệu sẽ được coi ;à rời rạc. 
 
+**Data formats**
+
+Primary versus secondary data
+
+Internal versus external data
+
+Continuous versus discrete data
+
+Qualitative versus quantitative data
+
+Nominal versus ordinal data
 
