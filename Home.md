@@ -586,3 +586,4 @@ Qualitative versus quantitative data
 
 Nominal versus ordinal data
 
+An unfair dataset does not accurately represent the population, causing skewed outcomes, low accuracy levels, and unreliable analysis.
