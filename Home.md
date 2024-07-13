@@ -587,3 +587,16 @@ Qualitative versus quantitative data
 Nominal versus ordinal data
 
 An unfair dataset does not accurately represent the population, causing skewed outcomes, low accuracy levels, and unreliable analysis.
+
+**Data types in spreadsheets**
+
+- Number
+
+- Text or string
+
+- Boolean (It's a new concept and I haven't heard about it. It relates to TRUE or FALSE
+
+[Origins of Boolean Algebra in the Logic of Classes:](https://www.cs.nmsu.edu/historical-projects/Projects/25520111217Boole-Venn-Peirce%20Intro%20to%20Boolean%20Algebra%20Project.pdf)
+
+[Database Search Tips: Boolean operators](https://libguides.mit.edu/c.php?g=175963&p=1158594)
+
