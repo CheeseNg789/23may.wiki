@@ -600,3 +600,9 @@ An unfair dataset does not accurately represent the population, causing skewed o
 
 [Database Search Tips: Boolean operators](https://libguides.mit.edu/c.php?g=175963&p=1158594)
 
+
+Wide data is preferred when | Long data is preferred when
+-- | --
+Creating tables and charts with a few variables about each subject | Storing a lot of variables about each subject. For example, 60 years worth of interest rates for each bank
+Comparing straightforward line graphs | Performing advanced statistical analysis or graphing
+
