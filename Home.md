@@ -606,3 +606,39 @@ Wide data is preferred when | Long data is preferred when
 Creating tables and charts with a few variables about each subject | Storing a lot of variables about each subject. For example, 60 years worth of interest rates for each bank
 Comparing straightforward line graphs | Performing advanced statistical analysis or graphing
 
+What is good data? It's ROCCC
+
+* Reliable
+
+* Original
+
+* Comprehensive
+
+* Current
+
+* Cited
+
+**Data anonymization**
+
+Data anonymization is used in just about every industry. That is why it is so important for data analysts to understand the basics. Here is a list of data that is often anonymized:
+
+* Telephone numbers
+
+* Names
+
+* License plates and license numbers
+
+* Social security numbers
+
+* IP addresses
+
+* Medical records
+
+* Email addresses
+
+* Photographs
+
+* Account numbers
+
+Consent(= agreement) is the aspect of data ethics that presumes an individual’s right to know how and why their personal data will be used before agreeing to provide it.
+
