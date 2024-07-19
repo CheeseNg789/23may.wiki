@@ -642,3 +642,18 @@ Data anonymization is used in just about every industry. That is why it is so im
 
 Consent(= agreement) is the aspect of data ethics that presumes an individual’s right to know how and why their personal data will be used before agreeing to provide it.
 
+**Understand open data**
+
+[Dataset Search](https://datasetsearch.research.google.com/): The Dataset Search is a search engine designed specifically for data sets; you can use this to search for specific data sets. 
+
+[U.S. government data site](https://data.gov/)
+
+Summary: There are 4 kinds of bias
+
+Confirmation bias: search for or interpret information in a way that confirms pre-existing beliefs
+
+Sampling bias: a sample that is not representative of the population as a whole
+
+Interpretation bias: interpret ambiguous situations in a positive or negative way
+
+Observer bias/experimenter bias: focus on different groups  to observe things differently 
