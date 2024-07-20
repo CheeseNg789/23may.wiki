@@ -657,3 +657,17 @@ Sampling bias: a sample that is not representative of the population as a whole
 Interpretation bias: interpret ambiguous situations in a positive or negative way
 
 Observer bias/experimenter bias: focus on different groups  to observe things differently 
+
+## Maximize databases in data analytics
+
+### Work with databases
+
+![image](https://github.com/user-attachments/assets/911dab09-1915-497d-a29a-af84bdc8664f)
+
+a primary key is an identifier that references a column in which each value is **unique**
+
+a foreign key is a field within a table that is a primary key in another table. A table can have only one primary key, but it can have multiple foreign keys
+
+
+
+
