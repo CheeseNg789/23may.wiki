@@ -672,8 +672,20 @@ a foreign key is a field within a table that is a primary key in another table. 
 
 CSV = comma-separated values
 
+There's 3 ways of importing data
+
+IMPORTRANGE = `=IMPORTRANGE("https://docs.google.com/thisisatestabc123", "sheet1!A1:F13")`
+
+[IMPORTRANGE](https://www.thedataschool.co.uk/anna-prosvetova/web-scraping-made-easy-import-html-tables-or-lists-using-google-sheets-and-excel/)
+
+[IMPORTDATA](https://support.google.com/docs/answer/3093335?hl=en)
 
 
+[Import functions on Google sheet](https://support.google.com/docs/answer/3093340?hl=en&ref_topic=9199554)
+
+=> Import offline cvs file: Choose Import button on the sheet
+
+=> Import online url file: Use function IMPORTRANGE, IMPORTHTML, IMPORTDATA
 
 
 
