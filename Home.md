@@ -668,6 +668,12 @@ a primary key is an identifier that references a column in which each value is *
 
 a foreign key is a field within a table that is a primary key in another table. A table can have only one primary key, but it can have multiple foreign keys
 
+### Access different data sources
+
+CSV = comma-separated values
+
+
+
 
 
 
