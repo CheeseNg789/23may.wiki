@@ -688,4 +688,11 @@ IMPORTRANGE = `=IMPORTRANGE("https://docs.google.com/thisisatestabc123", "sheet1
 => Import online url file: Use function IMPORTRANGE, IMPORTHTML, IMPORTDATA
 
 
+There's some sites to explore and practice public dataset (now, don't know to work with these datasets)
+
+https://cloud.google.com/datasets?hl=vi
+
+https://datasetsearch.research.google.com/
+
+https://cloud.google.com/bigquery/public-data
 
