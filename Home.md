@@ -696,3 +696,5 @@ https://datasetsearch.research.google.com/
 
 https://cloud.google.com/bigquery/public-data
 
+_Double click the bottom right corner to fill all the other blank cells with the inputted value_
+
