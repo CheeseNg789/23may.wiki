@@ -699,3 +699,26 @@ https://cloud.google.com/bigquery/public-data
 _Double click the bottom right corner to fill all the other blank cells with the inputted value_
 
 ### Large dataset in SQL
+
+BigQuery account: a sandbox account and a free-of-charge trial account
+
+A sandbox account allows you to practice writing queries and to explore public datasets free of charge, but it has 
+[quotas and limits](https://cloud.google.com/bigquery/quotas)
+, as well as some additional 
+[restrictions](https://cloud.google.com/bigquery/docs/sandbox#limits)
+
+If you decide to practice SQL queries on other database platforms, here are some resources to get started:
+
+[Getting Started with MySQL](https://dev.mysql.com/doc/mysql-getting-started/en/)
+
+[Getting Started with Microsoft SQL Server](https://docs.microsoft.com/en-us/sql/relational-databases/tutorial-getting-started-with-the-database-engine?view=sql-server-ver15)
+
+[Getting Started with PostgreSQL](https://www.postgresql.org/docs/10/tutorial-start.html)
+
+[Getting Started with SQLite](https://www.sqlite.org/quickstart.html)
+
+**Key takeaways**
+
+BigQuery's SQL workspace allows you to **search for public datasets**, **run SQL queries**, and even **upload your own data for analysis**. Whether you're working with public datasets, running SQL queries, or uploading your own data, BigQuery’s SQL workspace offers a range of features to support all kinds of data analysis tasks. Throughout this program, you will be using BigQuery to practice your SQL skills, so being familiar with the major components of your BigQuery console will help you navigate it effectively in the future!
+
+
