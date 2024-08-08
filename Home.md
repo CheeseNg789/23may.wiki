@@ -721,4 +721,9 @@ If you decide to practice SQL queries on other database platforms, here are some
 
 BigQuery's SQL workspace allows you to **search for public datasets**, **run SQL queries**, and even **upload your own data for analysis**. Whether you're working with public datasets, running SQL queries, or uploading your own data, BigQuery’s SQL workspace offers a range of features to support all kinds of data analysis tasks. Throughout this program, you will be using BigQuery to practice your SQL skills, so being familiar with the major components of your BigQuery console will help you navigate it effectively in the future!
 
+BigQuery is a serverless data warehouse managed by Google Cloud
+
+Keep in mind that SQL queries can be written in a lot of different ways and still return the same results.
+
+
 
