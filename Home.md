@@ -725,5 +725,84 @@ BigQuery is a serverless data warehouse managed by Google Cloud
 
 Keep in mind that SQL queries can be written in a lot of different ways and still return the same results.
 
+**Summary of SQL best practices**
+
+**Capitalization and case sensitivity**
+
+Capitalization usually doesn’t matter. Column names should be all **lowercase** (refer to the section on snake_case later in this guide). Table names should be in **CamelCase** (refer to the section on CamelCase later in this guide). 
+
+**Single or double quotes: '' or " "**
+
+It also doesn’t matter if you use single quotes ' ' or double quotes " " when referring to strings. Use double quotation mark if there's a value with single quotation mark like **Shepherd’s pie**
+
+`SELECT`
+      `friend`
+
+`FROM`
+      `FavoriteFoods`
+
+`WHERE`
+      `favorite_food = "Shepherd's pie"`
 
 
+**Comments as reminders**
+
+As you get more comfortable with SQL, you will be able to read and understand queries **at a glance.** Having comment helps to remind me what i do and also helps others understand it.
+
+So it is best to use -- and be consistent with it. When you add a comment to a query using --, the database query engine will ignore everything in the same line after --. It will continue to process the query starting on the next line.
+
+**snake_case names for columns**
+
+The best practice is to use snake_case. This means that 'total tickets', which has a space between the two words, should be entered as **total_tickets** with an underscore instead of a space. 
+
+**CamelCase names for tables**
+
+You can also use CamelCase capitalization when naming your table. CamelCase capitalization means that you capitalize the start of each word, like a two-humped (Bactrian) camel. So the table **TicketsByOccasion** uses CamelCase capitalization. Please note that the capitalization of the first word in CamelCase is optional; camelCase is also used. Some people differentiate between the two styles by calling **CamelCase**, **PascalCase**, and reserving camelCase for when the first word isn't capitalized, like a one-humped (Dromedary) camel; for example, **ticketsByOccasion**.
+
+**Indentation (thụt lề)**
+
+`SELECT `
+
+    `CASE`
+
+        `WHEN genre = 'horror' THEN 'Will not watch' `
+
+        `WHEN genre = 'documentary' THEN 'Will watch alone' `
+
+        `ELSE 'Watch with others' `
+
+        `END AS watch_category, COUNT(movie_title) AS number_of_movies`
+
+`FROM`
+
+    `MovieTheater`
+
+`GROUP BY`
+
+    `1`
+
+Now it is much easier to understand what you are trying to do in the **SELECT** clause. Sure, both queries will run without a problem because indentation doesn’t matter in SQL. But proper indentation is still important to keep lines short. And it will be valued by anyone reading your query, including yourself!
+
+**Multi-line comments**
+
+If you make comments that take up multiple lines, you can use **--** for each line. Or, if you have more than two lines of comments, it might be cleaner and easier is to use **/*** to start the comment and ***/** to close the comment. For example, you can use the **--** method like below:
+
+`-- Date: September 15, 2020 `
+
+`-- Analyst: Jazmin Cisneros `
+
+`-- Goal: Count the number of rows in the table `
+
+`SELECT `
+
+Or, use the /* */
+
+`/* Date: September 15, 2020 `
+
+`Analyst: Jazmin Cisneros `
+
+`Goal: Count the number of rows in the table `
+
+`*/`
+
+`SELECT`
