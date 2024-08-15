@@ -806,3 +806,14 @@ Or, use the /* */
 `*/`
 
 `SELECT`
+
+### Sublime Text and Atom (text editors used by developers for writing and editing code)
+
+Programming languages are used on the tools:
+
+- Sublime Text: Core written in C++, with extensibility provided by Python.
+
+- Atom: Built using JavaScript, HTML/CSS, and Node.js on the Electron framework.
+
+
+
