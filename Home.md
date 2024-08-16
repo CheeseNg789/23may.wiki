@@ -816,4 +816,11 @@ Programming languages are used on the tools:
 - Atom: Built using JavaScript, HTML/CSS, and Node.js on the Electron framework.
 
 
+Upload raw data (csv file) to BigQuery
+
+Write query statement (select, from, where)
+
+Add more criteria (AND) + narrow down the resul
+ 
+[Key takeaway](https://docs.google.com/document/d/19wbItlTSb111sQPhjF-AxjVksnRnsQTO32MEC6jBBvI/template/preview)
 
