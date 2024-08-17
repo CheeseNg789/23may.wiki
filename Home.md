@@ -820,7 +820,19 @@ Upload raw data (csv file) to BigQuery
 
 Write query statement (select, from, where)
 
-Add more criteria (AND) + narrow down the resul
+Add more criteria (AND) + narrow down the result
  
 [Key takeaway](https://docs.google.com/document/d/19wbItlTSb111sQPhjF-AxjVksnRnsQTO32MEC6jBBvI/template/preview)
+
+Activity: Create a custom table
+
+1. Download database to laptop and extract into files (PDF and CVS)
+
+2. Upload the txt file to BigQuery (name + code)
+
+3. Create a custom table with desired columns
+
+4. Write queries and add criteria 
+
+
 
