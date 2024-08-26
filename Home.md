@@ -834,5 +834,18 @@ Activity: Create a custom table
 
 4. Write queries and add criteria 
 
+**SQL practices**
+
+step 1: set up data (create BigQuery project, select and create project)
+
+step 2: choose a dataset - complex flow (choose "add" in Explorer pane, search project name, open dataset info)
+
+step 3: choose a table
+
+step 4: query data
+
+step 5: write queries
+
+![image](https://github.com/user-attachments/assets/c27b9db5-6d97-4f55-8e44-4c684d6235b7)
 
 
