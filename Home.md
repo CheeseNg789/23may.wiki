@@ -848,4 +848,8 @@ step 5: write queries
 
 ![image](https://github.com/user-attachments/assets/c27b9db5-6d97-4f55-8e44-4c684d6235b7)
 
+Column names should be written in lowercase. Or, for names with multiple words, snake case is used to separate each word with an underscore to make it more readable. 
+
+WebTrafficAnalytics (database table) is in camel case. Camel case means that the first letter of each word is capitalized; however, capitalizing the first letter is optional.
+
 
