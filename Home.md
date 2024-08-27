@@ -853,3 +853,21 @@ Column names should be written in lowercase. Or, for names with multiple words, 
 WebTrafficAnalytics (database table) is in camel case. Camel case means that the first letter of each word is capitalized; however, capitalizing the first letter is optional.
 
 
+Build connections on LinkeIn
+
+Quality over quantity: Connect right people and ask sent cold request (to show you're in job search and would like to know their hiring)
+
+Ask recommendations (references)
+
+Online connections:
+
+Subscriptions to newsletters like [Data Elixir](https://dataelixir.com/) to learn the names of data science experts who you can follow, or possibly even connect with if you have good reason to. 
+
+Hackathons (competitions) like those sponsored by [Kaggle](https://www.kaggle.com/), one of the largest data science and machine learning communities in the world.
+
+Meetups
+
+Platforms like LinkedIn and Twitter: use hashtag #dataanalyst, #dataanalytics,  #datascience
+
+ 
+
