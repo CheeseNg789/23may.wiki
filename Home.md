@@ -893,4 +893,9 @@ Module 3: **Data cleaning with SQL** (Apply basic SQL functions for use in clean
 
 Module 4: Verify and report on cleaning results (Verify data cleaning, create a changelog, document, and feedback
 
+Module 5: Add data to resume (Add technical skills to and job-ready skills to resume)
+
+Module 6: Course wrap up
+
+
 
