@@ -869,4 +869,19 @@ Meetups
 
 Platforms like LinkedIn and Twitter: use hashtag #dataanalyst, #dataanalytics,  #datascience
 
+# Process Data from Dirty to Clean
+
+By the end of this course, learners will:
+
+- Check for data integrity.
+
+- Apply data cleaning techniques using spreadsheets. 
+
+- Develop basic SQL queries for use on databases.
+
+- Use basic SQL functions to clean and transform data.
+
+- Verify the results of cleaning data.
+
+- Write an effective data cleaning report
  
