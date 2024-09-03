@@ -885,3 +885,12 @@ By the end of this course, learners will:
 
 - Write an effective data cleaning report
  
+Module 1: The importance of integrity (Deal with insufficient data and define margin of error)
+
+Module 2: Clean data for more accurate insights (Difference between clean and dirty data, how to clean data on spreadsheet and .csv file)
+
+Module 3: **Data cleaning with SQL** (Apply basic SQL functions for use in cleaning string variables and for transforming data variables - Áp dụng hàm SQL cơ bản để dọn dẹp biến chuỗi và chuyển đổi biến dữ liệu
+
+Module 4: Verify and report on cleaning results (Verify data cleaning, create a changelog, document, and feedback
+
+
