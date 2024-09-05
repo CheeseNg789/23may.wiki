@@ -898,4 +898,6 @@ Module 5: Add data to resume (Add technical skills to and job-ready skills to re
 Module 6: Course wrap up
 
 
+## Module 1: The importance of integrity
 
+A good analysis depends on the integrity of data, data integrity usually depends on using a common format. With a standard date format and comliance by all people and systems that work with the data, data integrity can be maintained. But no matter where data comes from, always be sure to check that it is valid, complete, and clean before I begin any analysis.
