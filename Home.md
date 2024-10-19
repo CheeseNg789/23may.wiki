@@ -917,7 +917,7 @@ A good analysis depends on the integrity of data, data integrity usually depends
 **Statistical significance:** The determination of whether your result could be due to random chance or not. The greater the significance, the less due to chance.
 
 
-What I should do if I face insufficient data challenges? Utilize and optimize the data I have by using a small sample to draw conclusion of a large sample and determining a confidence level
+What should I do if I face insufficient data challenges? Utilize and optimize the data I have by using a small sample to draw conclusion of a large sample and determining a confidence level
 
 
  
